@@ -2,6 +2,9 @@ Revision history for Perl module HTTP::Session
 
 {{$NEXT}}
 
+   - Add GitHub Actions CI (Linux, latest Perl) with SHA-pinned actions and
+     Dependabot updates for them. No change to the module itself.
+
 0.54 2026-06-27T22:35:07Z
 
    - This distribution is now deprecated (x_deprecated). Use
