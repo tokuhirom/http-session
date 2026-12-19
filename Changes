@@ -2,6 +2,8 @@ Revision history for Perl module HTTP::Session
 
 {{$NEXT}}
 
+    - Require Perl 5.24 or later (the Perl toolchain minimum).
+    - CI: test on Perl 5.44, 5.42 and 5.24.
    - Add GitHub Actions CI (Linux, latest Perl) with SHA-pinned actions and
      Dependabot updates for them. No change to the module itself.
 
